@@ -8,16 +8,16 @@ global.ButtonV2 = ButtonV2;
 global.Carousel = Carousel;
 global.AIRich = AIRich;
 
-global.pairingNumber = 212698498657;
+global.pairingNumber = 21269849865;
 global.owner = [
-  ['212698498657', 'noureddine Ouafy', true],
-  ['178903020732625', 'noureddine LID', true]
+  ['212698498657', 'mysto__off', true],
+  ['', '', true]
 ];
 
 
-global.namebot = 'gaff ai';
-global.author = 'Noureddine ouafy';
-global.source = 'https://chat.whatsapp.com/Hp3R0WWD5G8Li9HKBU6fn3';
+global.namebot = '𝗝𝗜𝗧𝗢𝗦𝗦𝗔 𝗕𝗢𝗧 𝗔𝗜 𝗩¹';
+global.author = '';
+global.source = 'https://whatsapp.com/channel/0029VbCxraN7T8bbAyc2j31J';
 
 global.wait = 'Loading... | جاري الانتظار';
 global.eror = 'There is an error... | وقع خطأ';
