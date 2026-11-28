@@ -1,7 +1,7 @@
 {
-  "name": "Gaff",
+  "name": "jitosssa-bot",
   "version": "2.0.0",
-  "description": "Lightweight WhatsApp Multi-Device bot built with Baileys.",
+  "description": "𝗝𝗜𝗧𝗢𝗦𝗦𝗔 𝗕𝗢𝗧 - بوت واتساب متعدد الأجهزة خفيف وسريع مبني بمكتبة Baileys.",
   "main": "index.js",
   "type": "module",
   "config": {
@@ -16,21 +16,22 @@
     "format": "prettier --write .",
     "lint": "eslint . --ext .js"
   },
-  "author": "AgusXzz",
-  "homepage": "https://github.com/AgusXzz/ChiiMD#readme",
+  "author": "adampilikro-byte",
+  "homepage": "https://github.com/adampilikro-byte/silana-v2#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AgusXzz/ChiiMD.git"
+    "url": "git+https://github.com/adampilikro-byte/silana-v2.git"
   },
   "bugs": {
-    "url": "https://github.com/AgusXzz/ChiiMD/issues"
+    "url": "https://github.com/adampilikro-byte/silana-v2/issues"
   },
   "keywords": [
+    "jitosssa-bot",
+    "jitosssa",
     "termux-whatsapp-bot",
     "whatsapp-bot",
     "whatsapp",
     "js-whatsapp",
-    "whatsapp",
     "Games-wabot",
     "wabot-aq",
     "multi-device",
@@ -48,7 +49,7 @@
     "node-fetch": "*",
     "cheerio": "^1.1.2",
     "file-type": "^17.1.1",
-    "crypto":"*",
+    "crypto": "*",
     "fluent-ffmpeg": "^2.1.3",
     "image-size": "^2.0.2",
     "link-preview-js": "^3.2.0",
