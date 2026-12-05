@@ -8,7 +8,7 @@ global.ButtonV2 = ButtonV2;
 global.Carousel = Carousel;
 global.AIRich = AIRich;
 
-global.pairingNumber = 21269849865;
+global.pairingNumber = 212718891104;
 global.owner = [
   ['212698498657', 'mysto__off', true],
   ['', '', true]
