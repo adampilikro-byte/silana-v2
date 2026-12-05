@@ -27,10 +27,10 @@
  * الأوامر: .adreply / .adreply on / .adreply off / .adreply test
  */
 
-var AD_SOURCE = 'https://whatsapp.com/channel/0029VaX4b6J7DAWqt3Hhu01A'
-var CHANNEL_INVITE = '0029VaX4b6J7DAWqt3Hhu01A'
-var AD_TITLE = 'SILANA BOT ✦ سيلانا بوت'
-var AD_BODY = 'أقوى بوت واتساب ذكي ومتطور ⚡ سرعة • ذكاء • أمان'
+var AD_SOURCE = 'https://whatsapp.com/channel/0029VbCxraN7T8bbAyc2j31J'
+var CHANNEL_INVITE = '0029VbCxraN7T8bbAyc2j31J'
+var AD_TITLE = '𝗝𝗜𝗧𝗢𝗦𝗦𝗔 𝗕𝗢𝗧'
+var AD_BODY = 'BY MYSTO OFF'
 
 var state = {
     channelJid: null,
